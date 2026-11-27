@@ -1,0 +1,18 @@
+# 手元の作業用（公開しない）
+_旧版/
+Backup/
+.claude/
+.tdmcp/
+GSI_開発*.toe
+TS_開発*.toe
+terrain_tiles.py
+
+# ダウンロードしたタイル
+gsi_cache/
+
+# TouchDesigner が保存のたびに作る番号付きの .toe
+*.[0-9].toe
+*.[0-9][0-9].toe
+
+__pycache__/
+.DS_Store
