@@ -156,6 +156,12 @@ exec(open(project.folder + '/build_gsi.py', encoding='utf-8').read())
 
 国土地理院「地理院タイル（標高タイル、全国最新写真（シームレス））」を加工して作成。公共データ利用規約（第1.0版）に従い、使う時は出典を書く。
 
+## 要望・不具合
+
+要望や不具合は、[Issue](https://github.com/ToyoshiMorioka/GSITerrainStream-TD/issues/new/choose) で送ってください。「不具合」と「要望」の書式があります。日本語でも英語でもかまいません。
+
+Feature requests and bug reports are welcome via [Issues](https://github.com/ToyoshiMorioka/GSITerrainStream-TD/issues/new/choose) (Japanese or English).
+
 ## ライセンス
 
 [MIT](LICENSE)（プログラムだけ。地理院タイルのデータは、国土地理院の利用条件に従う）
